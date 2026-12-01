@@ -84,11 +84,11 @@
                 "guid": "{e9fa2038-6e04-5b5a-b995-cbb9e39a0525}",
                 "hidden": false,
                 "name": "Ubuntu",
-                "commandline": "wsl.exe -d Ubuntu"
+                "commandline": "wsl.exe -d Ubuntu",
+                "startingDirectory": "\\\\wsl.localhost\\Ubuntu\\home\\wouter\\projects"
             }
         ]
     },
     "schemes": [],
-    "startupActions": "new-tab -p {e9fa2038-6e04-5b5a-b995-cbb9e39a0525} -d \\\\wsl.localhost\\Ubuntu\\home\\wouter\\projects ; split-pane -V -p {e9fa2038-6e04-5b5a-b995-cbb9e39a0525} -d \\\\wsl.localhost\\Ubuntu\\home\\wouter\\projects",
     "themes": []
 }
