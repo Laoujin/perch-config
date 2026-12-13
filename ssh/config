@@ -6,7 +6,7 @@ Host lab-01 lab-02
     User root
     IdentityFile ~/.ssh/id_rsa
 
-Host docker-01 apps-01 obs-01 itenium-01 agents-01
+Host docker-01 apps-01 obs-01 itenium-01 agents-01 ci-01
     HostName %h.lan.sangu.be
     User wouter
     IdentityFile ~/.ssh/id_rsa
